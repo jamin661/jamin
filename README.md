@@ -30,7 +30,7 @@ Perfect for beginners, students, and anyone interested in learning Flask, web de
 
 1. **Clone the repository**
 ```
-   git clone https://github.com/Swappy514/Flask_TODO-APP.git
+   git clone https://github.com/jamin661/jamin
    cd Flask_TODO-APP
 ```
 
